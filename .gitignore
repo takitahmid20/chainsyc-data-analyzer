@@ -1,0 +1,49 @@
+# Data files (too large for GitHub)
+data/raw/*.csv
+data/processed/*.csv
+data/*.csv
+data/splits/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model files
+*.pkl
+*.joblib
+*.h5
+
+# Results that can be regenerated
+results/figures/*.png
+results/logs/*
+emissions.csv
+
+# Keep structure with .gitkeep
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/splits/.gitkeep
+!results/figures/.gitkeep
+!results/logs/.gitkeep
+!results/metrics/.gitkeep

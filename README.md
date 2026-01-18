@@ -10,6 +10,16 @@ Supply chain management relies heavily on accurate demand forecasting. Poor pred
 
 **Source:** DataCo Global Supply Chain Dataset
 
+**📥 Download Dataset:**
+Due to file size limitations (>100MB), the dataset is not included in this repository. Please download it from:
+- **Kaggle:** [DataCo Supply Chain Dataset](https://www.kaggle.com/datasets/shashwatwork/dataco-smart-supply-chain-for-big-data-analysis)
+- **Alternative:** [DataCo Dataset on Data.World](https://data.world/dataco)
+
+After downloading, place the CSV file in:
+```
+data/raw/DataCoSupplyChainDataset.csv
+```
+
 **Volume Analyzed:**
 - Initial records: 180,520 transactions
 - After cleaning: 180,052 records
@@ -203,17 +213,21 @@ chainsync_experiments/
 ### Quick Start
 
 ```bash
-# Clone repository
+# 1. Clone repository
 git clone https://github.com/takitahmid20/chainsyc-data-analyzer.git
 cd chainsyc-data-analyzer
 
-# Install dependencies
+# 2. Download dataset from Kaggle
+# Link: https://www.kaggle.com/datasets/shashwatwork/dataco-smart-supply-chain-for-big-data-analysis
+# Place the CSV file in: data/raw/DataCoSupplyChainDataset.csv
+
+# 3. Install dependencies
 pip install -r requirements.txt
 
-# Run data preprocessing
+# 4. Run data preprocessing
 python3 scripts/data_preprocessing.py
 
-# Train models and evaluate
+# 5. Train models and evaluate
 python3 scripts/evaluate_models.py
 ```
 
