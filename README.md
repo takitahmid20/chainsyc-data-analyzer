@@ -92,6 +92,14 @@ Measured performance across multiple dimensions:
 
 **Key Finding:** ChainSync achieved 30.15% MAPE, representing a 20.5% improvement over manual methods and 48.3% improvement over ARIMA.
 
+![Forecast Accuracy Comparison](results/figures/forecast_accuracy.png)
+*Figure 1: Comparison of forecasting accuracy across different methods. ChainSync (LightGBM) achieves the lowest error rate.*
+
+### Data Distribution
+
+![Sales Distribution](results/figures/sales_distribution.png)
+*Figure 2: Distribution of sales values in the dataset showing the range and frequency of transaction amounts.*
+
 ### Statistical Validation
 
 Performed paired t-tests to validate improvements (n=1000 samples):
